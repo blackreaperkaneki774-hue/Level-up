@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": "minecraft:lapis_block",
+    "B": "minecraft:diamond_block",
+    "C": "levelup:orb_of_the_void"
+  },
+  "result": {
+    "id": "levelup:orb_of_reconstruction",
+    "count": 1
+  }
+}

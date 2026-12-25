@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "github.catchaos8.levelup.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["HungerMixin", "ItemStackMixin", "LivingEntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

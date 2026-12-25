@@ -1,0 +1,24 @@
+LevelUP - port para Minecraft 26.1.2 + NeoForge (ainda NAO compilado nem testado)
+
+GERAR O .jar (internet necessaria; o Gradle baixa o JDK 25 se faltar, mas precisa de um Java 17+ para iniciar)
+  Windows:    .\gradlew.bat build
+  Linux/Mac:  sh gradlew build
+  Saida: build/libs/
+
+MUDANCAS DE COMPORTAMENTO / CORRECOES
+  - Atributos padrao sem "generic." (ex.: minecraft:max_health). Configs antigas tambem funcionam.
+  - Fome: a reducao agora respeita o modo criativo.
+  - Pocoes: efeitos infinitos nao sao mais alterados.
+  - Orb of the Void mostra as proprias mensagens (antes usava as do Reconstruction).
+  - Servidor ignora pacotes com quantidade negativa ou indice invalido (dava pontos infinitos).
+  - Ajuste do limite por equipamento agora e verificado a cada tick do jogador.
+  - Nomes dos encantamentos adicionados ao en_us.json.
+
+MUNDOS VINDOS DA 1.21.1 (faca backup)
+  O formato salvo dos pontos distribuidos (stats e limites) mudou: eles provavelmente
+  voltam a zero. Nivel, XP e pontos livres usam o mesmo formato de antes.
+  Para repor: /levelup stats set <status> <valor> <jogador>
+
+PARA TESTAR
+  Abrir a tela (tecla \), gastar pontos, mover os sliders, morrer, usar os dois orbs,
+  craftar os orbs, quebrar blocos/matar mobs, comandos /levelup.

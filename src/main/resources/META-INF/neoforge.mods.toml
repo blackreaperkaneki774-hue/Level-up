@@ -1,0 +1,29 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="levelup"
+version="1.0.0+26.1.2"
+displayName="LevelUP"
+authors="CatChaos_8"
+description='''
+A mod that adds an RPG leveling system to minecraft.
+'''
+
+[[mixins]]
+config="levelup.mixins.json"
+
+[[dependencies.levelup]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.levelup]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2]"
+ordering="NONE"
+side="BOTH"

@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ABA",
+    "BCB",
+    "ABA"
+  ],
+  "key": {
+    "A": "minecraft:redstone",
+    "B": "minecraft:lapis_lazuli",
+    "C": "minecraft:ender_pearl"
+  },
+  "result": {
+    "id": "levelup:orb_of_the_void",
+    "count": 1
+  }
+}
